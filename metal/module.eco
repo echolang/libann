@@ -15,7 +15,7 @@
 #[depends: ".."]
 
 #[if: os == darwin || os == ios]
-#[requires: "echolang/libmetal" { version: "^0.1", source: git "https://github.com/echolang/libmetal" }]
+#[requires: "echolang/libmetal" { version: "^0.1.5" }]
 #[sources: "src/*.eco"]
 #[else]
 #[sources: "unsupported.eco"]
