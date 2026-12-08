@@ -1,15 +1,21 @@
 {
-  "lockVersion": 1,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/libcommand",
-      "version": "0.1.3",
+      "version": "0.1.6",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libcommand"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
-      "rev": "66cfafc150d27003883b0dc77463c2ccbbc2ab80",
-      "sha256": "ce492b34c286806505bdab0f5970eddfedc35796c5f7276ec50461470c2e554e",
+      "rev": "4020d4f35546c78372c06aa01248776bed596758",
+      "sha256": "4bfae8b9b27946520a9baa3cfa4cb4afa1d3cc91067e9593165442b54eb3bee5",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libcommand/0.1.6",
+        "sha256": "b675fff218191039c1e4313e83d3cdca65211ddc07f742139f40702520c5fc0a",
+        "path": ""
+      },
       "requires": []
     }
   ]

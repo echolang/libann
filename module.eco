@@ -15,7 +15,7 @@
 #[epm::license: "MIT"]
 #[epm::description: "A small artificial neural network trainer & runner library for echo."]
 
-#[requires: "echolang/libcommand" { version: "^0.1", source: git "https://github.com/echolang/libcommand" }]
+#[requires: "echolang/libcommand" { version: "^0.1.6" }]
 
 #[sources: "src/**/*.eco"]
 
