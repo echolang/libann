@@ -77,10 +77,12 @@ The whole file is `examples/xor.eco`.
 ## From another module
 
 ```bash
-epm add --path ../libann
+epm add echolang/libann
 ```
 
-That writes a `#[depends:]` line. Echo sees `namespace ann` as soon as the module loads. There is nothing to link. libann's own `#[requires:]` (libcommand) comes along: run `epm install` in your program and it lands in your `vendor/`.
+That writes a `#[requires:]` line and vendors the sources, with libann's own requirement (libcommand) alongside. Echo sees `namespace ann` as soon as the module loads. There is nothing to link.
+
+Working on libann next to your program? `epm add --path ../libann` depends on the checkout instead.
 
 ```echo
 use ann::{Act, Dense, Model, Sequential};
